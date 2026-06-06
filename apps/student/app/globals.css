@@ -1,0 +1,6 @@
+@import url('https://db.onlinewebfonts.com/c/b88ced40599ee76946d2aa71611109b4?family=GT+Flexa+Lt');
+@import "tailwindcss";
+
+* {
+  font-family: "GT Flexa Lt", sans-serif;
+}
