@@ -27,9 +27,9 @@ export default function FloatingSidebar() {
   return (
     <Box
       sx={{
-        position: 'fixed',
-        left: 0,
+        position: 'sticky',
         top: 0,
+        flexShrink: 0,
         background: '#ffffff',
         height: '100vh',
         width: isExpanded ? 210 : 80,

@@ -19,6 +19,7 @@ export const metadata: Metadata = {
 import { AppRouterCacheProvider } from '@mui/material-nextjs/v15-appRouter';
 import { TrainiqThemeProvider } from '@repo/ui/theme';
 import FloatingSidebar from '../Components/FloatingSidebar';
+import Header from '../Components/Header';
 
 export default function RootLayout({
   children,
@@ -35,10 +36,13 @@ export default function RootLayout({
       <body className={`${geistSans.variable} ${geistMono.variable}`} style={{ backgroundColor: '#faf9ff', color: '#0f172a', minHeight: '100vh' }}>
         <AppRouterCacheProvider>
           <TrainiqThemeProvider>
-            <FloatingSidebar />
-            <main style={{ paddingLeft: '130px', paddingRight: '24px', paddingTop: '24px', paddingBottom: '24px', minHeight: '100vh' }}>
-              {children}
-            </main>
+            <div style={{ display: 'flex', minHeight: '100vh' }}>
+              <FloatingSidebar />
+              <main style={{ flexGrow: 1, paddingLeft: '40px', paddingRight: '40px', paddingTop: '32px', paddingBottom: '32px', minHeight: '100vh' }}>
+                <Header />
+                {children}
+              </main>
+            </div>
           </TrainiqThemeProvider>
         </AppRouterCacheProvider>
       </body>
